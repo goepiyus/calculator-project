@@ -1,6 +1,6 @@
 python# Simple Calculator Application
 # Git & GitHub Capstone Project
-# Developer1 Branch: Added input validation feature
+# Developer2 Branch: Added modulus operation
 
 def add(a, b):
     result = a + b
@@ -35,7 +35,7 @@ def modulus(a, b):
 
 def calculator_menu():
     print("=" * 40)
-    print("   Welcome to Simple Calculator App - Updated by Developer1")
+    print("  Welcome to Simple Calculator App - Updated by Developer2")
     print("=" * 40)
     print("1. Addition")
     print("2. Subtraction")
